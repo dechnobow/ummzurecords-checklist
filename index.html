@@ -757,7 +757,7 @@ let activeDay = null, activeMonth = null;
 //   キー: c:<id> チェック / p:<id> プール（値はレコード）
 //   値:   { v, ts }。外したチェック・プールは項目ごと消す
 // 日付を削除すると、Worker が GitHub の data.json からその日を外す。
-const SYNC_API_BASE  = '';
+const SYNC_API_BASE  = 'https://ummzu-state.dechnobow-newtone.workers.dev';
 const SYNC_KEY       = 'ummzu-main';
 const LS_META        = 'uz_meta';
 const LS_OUTBOX      = 'uz_outbox';
