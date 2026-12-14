@@ -1,5 +1,199 @@
 [
   {
+    "date": "2026-12-14",
+    "category": "new",
+    "records": [
+      {
+        "id": "16375343808678",
+        "artist": "Line Up Oona",
+        "title": "Casserole",
+        "label": "Madagascar",
+        "format": "12\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261214_140957.jpg?v=1797226784",
+        "url": "https://ummzurecords.com/products/casserole",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16374625403046",
+        "artist": "New Busters",
+        "title": "My Feet On Fire",
+        "label": "Subway Dance",
+        "format": "12\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261214_141147.jpg?v=1797226271",
+        "url": "https://ummzurecords.com/products/my-feet-on-fire",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16370345017510",
+        "artist": "Renegade Soundwave",
+        "title": "Cocaine Sex",
+        "label": "Mute",
+        "format": "12\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261214_142443.jpg?v=1797226092",
+        "url": "https://ummzurecords.com/products/cocaine-sex",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16370344788134",
+        "artist": "Dr. Yann / Grandmaster Flash",
+        "title": "Vinyl Beat Of Two Turntables With Cybernetics And Bio-Feedback",
+        "label": "For Life Records",
+        "format": "12\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261214_142615.jpg?v=1797226514",
+        "url": "https://ummzurecords.com/products/vinyl-beat-of-two-turntables-with-cybernetics-and-bio-feedback",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16374625534118",
+        "artist": "Suns Of Arqa",
+        "title": "Kokoromochi",
+        "label": "Arka Sound",
+        "format": "12\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261214_141035.jpg?v=1797226192",
+        "url": "https://ummzurecords.com/products/kokoromochi",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16374625632422",
+        "artist": "Teknokrat's",
+        "title": "Tekno",
+        "label": "Espera",
+        "format": "LP",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261214_141118.jpg?v=1797226152",
+        "url": "https://ummzurecords.com/products/tekno",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16370343608486",
+        "artist": "Depth Charge",
+        "title": "Bounty Killer III",
+        "label": "D.C. Recordings",
+        "format": "12\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/IMG_5696.heic?v=1797226436",
+        "url": "https://ummzurecords.com/products/bounty-killer-iii",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16370343936166",
+        "artist": "Various",
+        "title": "Midwest Hardcorps 3 \"Listen To Techno\"",
+        "label": "Drop Bass Network",
+        "format": "12\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261214_142547.jpg?v=1797226471",
+        "url": "https://ummzurecords.com/products/midwest-hardcorps-3-listen-to-techno",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16374624944294",
+        "artist": "Ozone Layer",
+        "title": "Planetary Deterioration",
+        "label": "Area Code Records",
+        "format": "12\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/IMG_5734.heic?v=1797226336",
+        "url": "https://ummzurecords.com/products/planetary-deterioration",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "category": "new",
+    "records": [
+      {
+        "id": "16370343280806",
+        "artist": "Indo Neko",
+        "title": "アジャンタの月夜",
+        "label": "Conneca Record",
+        "format": "7\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261213_142457.jpg?v=1797152738",
+        "url": "https://ummzurecords.com/products/%E3%82%A2%E3%82%B8%E3%83%A3%E3%83%B3%E3%82%BF%E3%81%AE%E6%9C%88%E5%A4%9C",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16370342428838",
+        "artist": "dip in the pool",
+        "title": "Miracle Play 天使が降る夜",
+        "label": "Moon Records",
+        "format": "7\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261213_142607.jpg?v=1797152678",
+        "url": "https://ummzurecords.com/products/miracle-play-%E5%A4%A9%E4%BD%BF%E3%81%8C%E9%99%8D%E3%82%8B%E5%A4%9C",
+        "used": false,
+        "preorder": false,
+        "inStock": false
+      },
+      {
+        "id": "16370345312422",
+        "artist": "Chinatsu Kuzuu",
+        "title": "St. Agnes' Eve",
+        "label": "Sarusuberi",
+        "format": "7\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261213_142535.jpg?v=1797152791",
+        "url": "https://ummzurecords.com/products/st-agnes-eve",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16370345443494",
+        "artist": "Inflatable Boy Clams",
+        "title": "Inflatable Boy Clams",
+        "label": "Subterranean Records",
+        "format": "2 x 7\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261213_142636.jpg?v=1797152841",
+        "url": "https://ummzurecords.com/products/inflatable-boy-clams",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16370345705638",
+        "artist": "Brenda Ray",
+        "title": "Star Light / Please Be Mine Tonight",
+        "label": "Wambesi",
+        "format": "7\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/IMG_5694.heic?v=1797155253",
+        "url": "https://ummzurecords.com/products/star-light-please-be-mine-tonight",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "category": "new",
     "records": [
