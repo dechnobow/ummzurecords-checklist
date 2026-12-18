@@ -1,5 +1,89 @@
 [
   {
+    "date": "2026-12-17",
+    "category": "new",
+    "records": [
+      {
+        "id": "16389463670950",
+        "artist": "Hamiet Bluiett",
+        "title": "Endangered Species",
+        "label": "India Navigation",
+        "format": "LP",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261217_134540.jpg?v=1797482915",
+        "url": "https://ummzurecords.com/products/endangered-species",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16389416976550",
+        "artist": "Coil",
+        "title": "Scatology",
+        "label": "Force & Form / K.422",
+        "format": "LP",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261217_132053.jpg?v=1797481706",
+        "url": "https://ummzurecords.com/products/scatology",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16389382570150",
+        "artist": "The Archie Shepp-Bill Dixon Quartet",
+        "title": "The Archie Shepp-Bill Dixon Quartet",
+        "label": "Savoy Records",
+        "format": "LP",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261217_132124.jpg?v=1797481744",
+        "url": "https://ummzurecords.com/products/the-archie-shepp-bill-dixon-quartet",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16389436309670",
+        "artist": "Guyver",
+        "title": "Death 2 Darkness EP",
+        "label": "Bloody Fist Records",
+        "format": "12\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/IMG_5776.heic?v=1797481674",
+        "url": "https://ummzurecords.com/products/death-2-darkness-ep",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16389313298598",
+        "artist": "Cranioclast",
+        "title": "A Con Cristal",
+        "label": "CoC",
+        "format": "12\"",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261217_131930.jpg?v=1797481631",
+        "url": "https://ummzurecords.com/products/a-con-cristal",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      },
+      {
+        "id": "16389488935078",
+        "artist": "Schweizer/Carl Quartet",
+        "title": "Goose Pannée",
+        "label": "FMP",
+        "format": "LP",
+        "genre": "",
+        "img": "https://cdn.shopify.com/s/files/1/0746/7597/8406/files/Photoroom_20261217_134615.jpg?v=1797482939",
+        "url": "https://ummzurecords.com/products/goose-pannee-1",
+        "used": false,
+        "preorder": false,
+        "inStock": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "category": "new",
     "records": [
